@@ -1,0 +1,856 @@
+[
+  {
+    "id": 39,
+    "name": "Emily Rodriguez",
+    "email": "emily@forward.ai",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "weak_skills": [
+      "AWS",
+      "Docker"
+    ],
+    "readiness_score": 68,
+    "level": "MEDIUM",
+    "interview_status": "Phone Screen",
+    "created_at": "2026-03-28T16:50:29.567442",
+    "updated_at": "2026-03-28T16:50:29.567456"
+  },
+  {
+    "id": 40,
+    "name": "David Kim",
+    "email": "david@forward.ai",
+    "skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Docker",
+      "Kubernetes"
+    ],
+    "weak_skills": [
+      "React"
+    ],
+    "readiness_score": 85,
+    "level": "HIGH",
+    "interview_status": "Final Round",
+    "created_at": "2026-03-28T16:50:29.567459",
+    "updated_at": "2026-03-28T16:50:29.567462"
+  },
+  {
+    "id": 41,
+    "name": "Emily Rodriguez",
+    "email": "emily@forward.ai",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "weak_skills": [
+      "AWS",
+      "Docker"
+    ],
+    "readiness_score": 68,
+    "level": "MEDIUM",
+    "interview_status": "Phone Screen",
+    "created_at": "2026-03-28T16:50:29.769271",
+    "updated_at": "2026-03-28T16:50:29.769285"
+  },
+  {
+    "id": 42,
+    "name": "David Kim",
+    "email": "david@forward.ai",
+    "skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Docker",
+      "Kubernetes"
+    ],
+    "weak_skills": [
+      "React"
+    ],
+    "readiness_score": 85,
+    "level": "HIGH",
+    "interview_status": "Final Round",
+    "created_at": "2026-03-28T16:50:29.769289",
+    "updated_at": "2026-03-28T16:50:29.769292"
+  },
+  {
+    "id": 43,
+    "name": "Emily Rodriguez",
+    "email": "emily@forward.ai",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "weak_skills": [
+      "AWS",
+      "Docker"
+    ],
+    "readiness_score": 68,
+    "level": "MEDIUM",
+    "interview_status": "Phone Screen",
+    "created_at": "2026-03-28T16:50:29.969632",
+    "updated_at": "2026-03-28T16:50:29.969646"
+  },
+  {
+    "id": 44,
+    "name": "David Kim",
+    "email": "david@forward.ai",
+    "skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Docker",
+      "Kubernetes"
+    ],
+    "weak_skills": [
+      "React"
+    ],
+    "readiness_score": 85,
+    "level": "HIGH",
+    "interview_status": "Final Round",
+    "created_at": "2026-03-28T16:50:29.969650",
+    "updated_at": "2026-03-28T16:50:29.969653"
+  },
+  {
+    "id": 47,
+    "name": "Emily Rodriguez",
+    "email": "emily@forward.ai",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "weak_skills": [
+      "AWS",
+      "Docker"
+    ],
+    "readiness_score": 68,
+    "level": "MEDIUM",
+    "interview_status": "Phone Screen",
+    "created_at": "2026-03-28T16:50:30.403833",
+    "updated_at": "2026-03-28T16:50:30.403849"
+  },
+  {
+    "email": "sanjana@gmail.com",
+    "name": "Sanjana",
+    "skills": [
+      "Machine Learning",
+      "Java",
+      "Python",
+      "Algorithms",
+      "Git",
+      "Sql",
+      "Github",
+      "Data Structures",
+      "SQL"
+    ],
+    "weak_skills": [
+      "JavaScript",
+      "Python",
+      "Php",
+      "Node.js",
+      "Ruby",
+      "Docker",
+      "System Design",
+      "AWS",
+      "C++",
+      "C#",
+      "Javascript",
+      "React"
+    ],
+    "readiness_score": 38,
+    "level": "LOW",
+    "recommended_roles": [
+      "Backend Developer",
+      "Machine Learning Engineer",
+      "Software Engineer"
+    ],
+    "last_analysis": "2026-04-21T22:07:02.851260",
+    "id": 49,
+    "created_at": "2026-03-28T18:22:19.809838",
+    "updated_at": "2026-04-21T22:07:02.851337",
+    "department": "Computer Science"
+  },
+  {
+    "email": "Hamsika@gmail.com",
+    "name": "Hamsika",
+    "skills": [
+      "Python",
+      "R",
+      "Django",
+      "Sql"
+    ],
+    "weak_skills": [
+      "Java",
+      "Javascript",
+      "C++",
+      "C#",
+      "Ruby"
+    ],
+    "readiness_score": 54,
+    "level": "MEDIUM",
+    "recommended_roles": [
+      "Backend Developer",
+      "Machine Learning Engineer",
+      "Data Scientist"
+    ],
+    "last_analysis": "2026-03-28T18:39:17.519383",
+    "id": 50,
+    "created_at": "2026-03-28T18:39:17.519853",
+    "updated_at": "2026-03-28T18:39:17.519895"
+  },
+  {
+    "email": "ellen@gamil.com",
+    "name": "Ellen",
+    "skills": [
+      "Python",
+      "R",
+      "Django",
+      "Sql"
+    ],
+    "weak_skills": [
+      "Java",
+      "Javascript",
+      "C++",
+      "C#",
+      "Ruby"
+    ],
+    "readiness_score": 54,
+    "level": "MEDIUM",
+    "recommended_roles": [
+      "Backend Developer",
+      "Machine Learning Engineer",
+      "Data Scientist"
+    ],
+    "last_analysis": "2026-03-28T19:20:13.929346",
+    "id": 51,
+    "created_at": "2026-03-28T19:20:13.929401",
+    "updated_at": "2026-03-28T19:20:13.929406"
+  },
+  {
+    "email": "hatesa@gmail.com",
+    "name": "Hatesa",
+    "skills": [
+      "Python",
+      "Java",
+      "Sql",
+      "Github",
+      "Data Structures",
+      "Algorithms"
+    ],
+    "weak_skills": [
+      "Javascript",
+      "C++",
+      "C#",
+      "Ruby",
+      "Php"
+    ],
+    "readiness_score": 63,
+    "level": "MEDIUM",
+    "recommended_roles": [
+      "Backend Developer",
+      "Machine Learning Engineer",
+      "Data Scientist"
+    ],
+    "last_analysis": "2026-03-28T19:24:48.885193",
+    "id": 52,
+    "created_at": "2026-03-28T19:24:48.885641",
+    "updated_at": "2026-03-28T19:24:48.885653"
+  },
+  {
+    "name": "Daniel",
+    "email": "daniel@forward.ai",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "Machine Learning",
+      "Leadership",
+      "Git",
+      "React",
+      "Django",
+      "Python",
+      "Algorithms",
+      "Statistics",
+      "Data Structures",
+      "Deep Learning",
+      "SQL",
+      "Node.js",
+      "PyTorch"
+    ],
+    "weak_skills": [
+      "JavaScript",
+      "Python",
+      "React",
+      "Docker",
+      "System Design",
+      "AWS",
+      "SQL",
+      "Node.js"
+    ],
+    "readiness_score": 32,
+    "level": "LOW",
+    "recommended_roles": [
+      "Backend Developer",
+      "Machine Learning Engineer",
+      "Software Engineer"
+    ],
+    "id": 53,
+    "created_at": "2026-03-28T19:36:43.788401",
+    "updated_at": "2026-04-21T22:01:43.828564",
+    "last_analysis": "2026-04-21T22:01:43.828513",
+    "department": "Computer Science"
+  },
+  {
+    "name": "Tejasrigonu",
+    "email": "tejasrigonu@gmail.com",
+    "skills": [
+      "React",
+      "Point Cloud",
+      "Algorithms",
+      "C++",
+      "Statistics",
+      "MySQL",
+      "VLA Models",
+      "ROS",
+      "Robotics",
+      "Motion Planning",
+      "Kotlin",
+      "Swift",
+      "Simulation",
+      "Reinforcement Learning",
+      "NVIDIA Isaac Sim",
+      "Computer Vision",
+      "python",
+      "PyTorch",
+      "Leadership",
+      "PostgreSQL",
+      "Linux",
+      "Python",
+      "MATLAB",
+      "Django",
+      "Java",
+      "Deep Learning",
+      "Robot Learning",
+      "Machine Learning",
+      "SLAM",
+      "JavaScript",
+      "SQL",
+      "Git",
+      "Data Structures"
+    ],
+    "weak_skills": [
+      "React",
+      "Docker",
+      "Algorithms",
+      "Python",
+      "REST API",
+      "TensorFlow",
+      "C++",
+      "ROS",
+      "Deep Learning",
+      "Machine Learning",
+      "Node.js",
+      "AWS",
+      "Computer Vision",
+      "JavaScript",
+      "TypeScript",
+      "System Design",
+      "PyTorch",
+      "SQL",
+      "Git",
+      "Data Structures"
+    ],
+    "readiness_score": 45,
+    "level": "LOW",
+    "recommended_roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Machine Learning Engineer"
+    ],
+    "last_analysis": "2026-04-21T22:31:54.673971",
+    "id": 54,
+    "created_at": "2026-03-28T22:18:29.008519",
+    "updated_at": "2026-04-21T22:31:54.674369",
+    "department": "Computer Science"
+  },
+  {
+    "name": "zootopia",
+    "email": "zootopia@gmail.com",
+    "skills": [
+      "java"
+    ],
+    "weak_skills": [],
+    "readiness_score": 50,
+    "level": "MEDIUM",
+    "recommended_roles": [],
+    "last_analysis": "2026-03-28T22:19:44.482164",
+    "id": 55,
+    "created_at": "2026-03-28T22:19:44.482210",
+    "updated_at": "2026-03-28T22:19:44.482214"
+  },
+  {
+    "name": "ram",
+    "email": "ram@gmail.com",
+    "skills": [
+      "java"
+    ],
+    "weak_skills": [],
+    "readiness_score": 80,
+    "level": "MEDIUM",
+    "recommended_roles": [],
+    "last_analysis": "2026-03-29T11:46:54.707444",
+    "id": 56,
+    "created_at": "2026-03-29T11:46:54.708439",
+    "updated_at": "2026-03-29T11:46:54.708456"
+  },
+  {
+    "email": "lakshman@gmail.com",
+    "name": "Lakshman",
+    "skills": [
+      "Algorithms",
+      "Data Structures",
+      "Git",
+      "Java",
+      "Machine Learning",
+      "SQL"
+    ],
+    "weak_skills": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS"
+    ],
+    "readiness_score": 46,
+    "level": "LOW",
+    "recommended_roles": [
+      "Software Engineer",
+      "Machine Learning Engineer",
+      "Backend Developer"
+    ],
+    "last_analysis": "2026-03-29T11:47:35.119124",
+    "id": 57,
+    "created_at": "2026-03-29T11:47:35.119162",
+    "updated_at": "2026-03-29T11:47:35.119167"
+  },
+  {
+    "email": "rajeshwari@gmail.com",
+    "name": "Rajeshwari",
+    "skills": [
+      "Algorithms",
+      "Data Structures",
+      "Git",
+      "Java",
+      "Machine Learning",
+      "Python",
+      "SQL"
+    ],
+    "weak_skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "readiness_score": 57,
+    "level": "MEDIUM",
+    "recommended_roles": [
+      "Software Engineer",
+      "Machine Learning Engineer",
+      "Backend Developer"
+    ],
+    "last_analysis": "2026-03-31T10:38:24.444370",
+    "id": 58,
+    "created_at": "2026-03-31T10:38:24.444848",
+    "updated_at": "2026-03-31T10:38:24.444854"
+  },
+  {
+    "name": "Sarah Williams",
+    "email": "sarah@forward.ai",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "weak_skills": [
+      "System Design",
+      "Cloud Architecture"
+    ],
+    "readiness_score": 92,
+    "level": "HIGH",
+    "recommended_roles": [
+      "Machine Learning Engineer",
+      "Data Scientist"
+    ],
+    "id": 59,
+    "created_at": "2026-03-31T10:40:59.049863",
+    "updated_at": "2026-03-31T10:40:59.049880"
+  },
+  {
+    "name": "Michael Chen",
+    "email": "michael@forward.ai",
+    "skills": [
+      "Java",
+      "SQL",
+      "HTML",
+      "CSS"
+    ],
+    "weak_skills": [
+      "React",
+      "Node.js",
+      "Docker"
+    ],
+    "readiness_score": 45,
+    "level": "LOW",
+    "recommended_roles": [
+      "Backend Developer"
+    ],
+    "id": 60,
+    "created_at": "2026-03-31T10:40:59.068804",
+    "updated_at": "2026-03-31T10:40:59.068818"
+  },
+  {
+    "email": "anusha@gmaul.com",
+    "name": "Anusha",
+    "skills": [
+      "Algorithms",
+      "Data Structures",
+      "Git",
+      "Java",
+      "Machine Learning",
+      "Python",
+      "SQL"
+    ],
+    "weak_skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "readiness_score": 57,
+    "level": "MEDIUM",
+    "recommended_roles": [
+      "Software Engineer",
+      "Machine Learning Engineer",
+      "Backend Developer"
+    ],
+    "last_analysis": "2026-04-08T15:10:32.453261",
+    "id": 61,
+    "created_at": "2026-04-08T15:10:32.454950",
+    "updated_at": "2026-04-08T15:10:32.454955"
+  },
+  {
+    "email": "sahithya@gmail.com",
+    "name": "Sahithya",
+    "skills": [
+      "Algorithms",
+      "Data Structures",
+      "Git",
+      "Java",
+      "Machine Learning",
+      "Python",
+      "SQL"
+    ],
+    "weak_skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker",
+      "System Design"
+    ],
+    "readiness_score": 67,
+    "level": "MEDIUM",
+    "recommended_roles": [
+      "Software Engineer",
+      "Machine Learning Engineer",
+      "Backend Developer"
+    ],
+    "last_analysis": "2026-04-10T17:10:35.036834",
+    "department": "Computer Science",
+    "id": 62,
+    "created_at": "2026-04-10T17:10:35.037527",
+    "updated_at": "2026-04-10T17:10:35.037535"
+  },
+  {
+    "email": "lilly@hmail.com",
+    "name": "Lilly",
+    "skills": [
+      "JavaScript",
+      "Kotlin",
+      "Linux",
+      "Python"
+    ],
+    "weak_skills": [
+      "React",
+      "Node.js",
+      "SQL",
+      "AWS",
+      "Docker",
+      "Git"
+    ],
+    "readiness_score": 39,
+    "level": "LOW",
+    "recommended_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Software Engineer"
+    ],
+    "last_analysis": "2026-04-16T14:40:56.026870",
+    "department": "Information Technology",
+    "id": 63,
+    "created_at": "2026-04-16T14:40:56.028775",
+    "updated_at": "2026-04-16T14:40:56.028780"
+  },
+  {
+    "email": "harshita@gmail.com",
+    "name": "Harshita",
+    "skills": [
+      "Algorithms",
+      "Data Structures",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Kotlin",
+      "Machine Learning",
+      "MySQL",
+      "PostgreSQL",
+      "Python",
+      "React",
+      "SQL",
+      "Swift"
+    ],
+    "weak_skills": [
+      "Node.js",
+      "AWS",
+      "Docker",
+      "System Design",
+      "REST API",
+      "TypeScript"
+    ],
+    "readiness_score": 100,
+    "level": "HIGH",
+    "recommended_roles": [
+      "Software Engineer",
+      "Full Stack Developer",
+      "Machine Learning Engineer"
+    ],
+    "last_analysis": "2026-04-16T14:47:12.045849",
+    "department": "Computer Science",
+    "id": 64,
+    "created_at": "2026-04-16T14:47:12.045982",
+    "updated_at": "2026-04-16T14:47:12.045991"
+  },
+  {
+    "email": "srigodha@gmail.com",
+    "name": "Srigodha",
+    "skills": [
+      "JavaScript",
+      "Kotlin",
+      "Linux",
+      "Python"
+    ],
+    "weak_skills": [
+      "React",
+      "Node.js",
+      "SQL",
+      "AWS",
+      "Docker",
+      "Git"
+    ],
+    "readiness_score": 39,
+    "level": "LOW",
+    "recommended_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Software Engineer"
+    ],
+    "last_analysis": "2026-04-18T21:10:33.463521",
+    "department": "Information Technology",
+    "id": 65,
+    "created_at": "2026-04-18T21:10:33.463574",
+    "updated_at": "2026-04-18T21:10:33.463580"
+  },
+  {
+    "email": "dana@gmail.com",
+    "name": "Dana",
+    "skills": [
+      "Algorithms",
+      "Data Structures",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Kotlin",
+      "Machine Learning",
+      "MySQL",
+      "PostgreSQL",
+      "Python",
+      "React",
+      "SQL",
+      "Swift"
+    ],
+    "weak_skills": [
+      "Node.js",
+      "AWS",
+      "Docker",
+      "System Design",
+      "REST API",
+      "TypeScript"
+    ],
+    "readiness_score": 100,
+    "level": "HIGH",
+    "recommended_roles": [
+      "Software Engineer",
+      "Full Stack Developer",
+      "Machine Learning Engineer"
+    ],
+    "last_analysis": "2026-04-18T21:47:07.227459",
+    "department": "Computer Science",
+    "id": 66,
+    "created_at": "2026-04-18T21:47:07.227520",
+    "updated_at": "2026-04-18T21:47:07.227524"
+  },
+  {
+    "email": "pranavi@gmail.com",
+    "name": "Pranavi",
+    "skills": [
+      "Algorithms",
+      "Data Structures",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Kotlin",
+      "Machine Learning",
+      "MySQL",
+      "PostgreSQL",
+      "Python",
+      "React",
+      "SQL",
+      "Swift"
+    ],
+    "weak_skills": [
+      "Node.js",
+      "AWS",
+      "Docker",
+      "System Design",
+      "REST API",
+      "TypeScript"
+    ],
+    "readiness_score": 100,
+    "level": "HIGH",
+    "recommended_roles": [
+      "Software Engineer",
+      "Full Stack Developer",
+      "Machine Learning Engineer"
+    ],
+    "last_analysis": "2026-04-18T21:51:12.070860",
+    "department": "Computer Science",
+    "id": 67,
+    "created_at": "2026-04-18T21:51:12.070977",
+    "updated_at": "2026-04-18T21:51:12.070987"
+  },
+  {
+    "email": "varshitha@gmail.com",
+    "name": "Varshitha",
+    "skills": [
+      "Computer Vision",
+      "Deep Learning",
+      "Git",
+      "Linux",
+      "Machine Learning",
+      "PyTorch",
+      "Python"
+    ],
+    "weak_skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "AWS",
+      "Docker"
+    ],
+    "readiness_score": 77,
+    "level": "MEDIUM",
+    "recommended_roles": [
+      "Machine Learning Engineer",
+      "Data Scientist",
+      "DevOps Engineer"
+    ],
+    "last_analysis": "2026-04-21T20:21:03.380257",
+    "department": "Computer Science",
+    "id": 68,
+    "created_at": "2026-04-21T20:21:03.381985",
+    "updated_at": "2026-04-21T20:21:03.382004"
+  },
+  {
+    "email": "harshitha@gmail.com",
+    "name": "Harshitha",
+    "skills": [
+      "Python",
+      "Django",
+      "PyTorch",
+      "Deep Learning",
+      "ROS",
+      "SQL",
+      "Git",
+      "Machine Learning"
+    ],
+    "weak_skills": [
+      "React",
+      "Docker",
+      "TensorFlow",
+      "Computer Vision",
+      "JavaScript",
+      "C++",
+      "PyTorch",
+      "SQL",
+      "Git",
+      "Machine Learning",
+      "AWS"
+    ],
+    "readiness_score": 45,
+    "level": "LOW",
+    "recommended_roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Data Scientist"
+    ],
+    "last_analysis": "2026-04-21T22:33:01.036461",
+    "department": "Computer Science",
+    "id": 69,
+    "created_at": "2026-04-21T22:05:16.572787",
+    "updated_at": "2026-04-21T22:33:01.036522"
+  },
+  {
+    "email": "latha@gmail.com",
+    "name": "Latha",
+    "skills": [],
+    "weak_skills": [
+      "Python",
+      "JavaScript",
+      "React",
+      "SQL",
+      "AWS"
+    ],
+    "readiness_score": 39,
+    "level": "LOW",
+    "recommended_roles": [],
+    "last_analysis": "2026-04-21T22:11:34.386198",
+    "department": "Computer Science",
+    "id": 70,
+    "created_at": "2026-04-21T22:11:34.387587",
+    "updated_at": "2026-04-21T22:11:34.387608"
+  }
+]

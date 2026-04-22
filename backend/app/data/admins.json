@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "email": "admin@forward.ai",
+    "password": "admin123",
+    "name": "Admin User",
+    "role": "super_admin"
+  }
+]

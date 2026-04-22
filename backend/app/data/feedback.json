@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "CSE department not receiving placement updates",
+    "description": "The CSE department has consistently failed to receive critical placement updates from the central placement office or recruiting companies. As a result:\n\nStudents miss application deadlines\n\nPlacement drive schedules are not communicated in time\n\nInternship and job announcements are delayed or never reach the department\n\nSelected candidates are not informed in a timely manner\n\nThis lack of communication has directly impacted student placement opportunities and created confusion and anxiety. Please investigate the communication breakdown and establish a reliable mechanism to ensure all placement updates reach the CSE department promptly",
+    "category": "Academic",
+    "status": "Resolved",
+    "upvotes": 1,
+    "downvotes": 1,
+    "net_votes": 0,
+    "created_at": "2026-04-15T15:04:16.641264",
+    "updated_at": "2026-04-15T15:08:38.011787",
+    "submitted_by": "acc9690ac394b5c7",
+    "admin_response": "Thank you for bringing this to our attention. We have reviewed our distribution list and found that certain emails to the CSE department were bouncing back due to an outdated departmental email ID. The issue has been corrected. Moving forward, we will also add two additional CSE faculty contacts to ensure redundancy."
+  }
+]
